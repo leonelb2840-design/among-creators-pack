@@ -29,7 +29,7 @@
 
 ### Minecraft Java Edition
 
-**(Próximamente)**
+- [🔨 Curseforge](https://www.curseforge.com/minecraft/texture-packs/likethetrailers-for-java)
 
 ———
 
