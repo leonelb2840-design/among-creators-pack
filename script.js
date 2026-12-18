@@ -181,9 +181,10 @@ window.addEventListener('appinstalled', () => {
         return collabs.map(c => ({
             title: c.title,
             shortName: (() => {
-    const name = c.title.replace(/^[^\p{L}\p{N}]+/u, '').trim();
-    return name.length > 20 ? name.substring(0, 18) + '…' : name;
-})(),           markdown: c.lines.join('\n')
+                const name = c.title.replace(/^[^\p{L}\p{N}]+/u, '').trim();
+                return name.length > 20 ? name.substring(0, 18) + '…' : name;
+            })(),
+            markdown: c.lines.join('\n')
         }));
     }
 })();
@@ -195,12 +196,13 @@ window.addEventListener('appinstalled', () => {
     if (!picker || !detail) return;
 
     const DOWNLOAD_LINKS = {
+        'V3': 'https://drive.google.com/file/d/105a_m9Ah-yYz4n7ew14nTzug2Y0R_6sd/view?usp=drivesdk',
         'V2': 'https://drive.google.com/file/d/1de7nj_RgY870lfyF6xfqnPIWNGjPWJrb/view?usp=drivesdk',
         'V1': 'https://drive.google.com/file/d/1Ua0-AkPX7PCkbjRzYfHDdmhol2DjuIBl/view?usp=drivesdk',
         'V0.1': null
     };
 
-    const CURRENT_VERSION = 'V2';
+    const CURRENT_VERSION = 'V3';
     const SKIP_VERSIONS = ['sin publicar', 'unreleased'];
 
     try {
@@ -337,6 +339,7 @@ window.addEventListener('appinstalled', () => {
             .replace(/`(.+?)`/g, '<code>$1</code>');
     }
 })();
+
 const themeToggle = document.getElementById('themeToggle');
 
 const savedTheme = localStorage.getItem('theme');
