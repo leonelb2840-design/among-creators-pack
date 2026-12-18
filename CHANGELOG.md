@@ -11,7 +11,7 @@ y este proyecto se adhiere a [Versionado Semántico](https://semver.org/lang/es/
 
 ### Nuevo
 - Arreglo de nombres
-- Creación Del estudio Creatorsus Labs y sus divisiones
+- Creación Del estudio [Creatorsus Labs](https://creatorsus-d-g.github.io/) y sus divisiones
 - Mas Artes
 - Galería de previews de recursos
 - Logo
