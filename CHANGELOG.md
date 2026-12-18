@@ -7,13 +7,22 @@ y este proyecto se adhiere a [Versionado Semántico](https://semver.org/lang/es/
 
 ---
 
-## [Sin publicar]
+## [V3] - 2026
 
-### Próximamente
-- Nuevos recursos para la V3
-- Posible integración con más herramientas para creadores
-- Sistema de comentarios y valoraciones públicas
+### Nuevo
+- Arreglo de nombres
+- Creación Del estudio Creatorsus Labs y sus divisiones
+- Mas Artes
 - Galería de previews de recursos
+- Logo
+- Mas Colaboraciones
+- Mas herramientas webs bajo el estudio 
+- Mayor estabilidad
+
+
+### Cambios / Arreglos
+- Correccion de créditos y nombres
+- Compresion a nivel 7 / Ultra en formato .7z
 
 ---
 
